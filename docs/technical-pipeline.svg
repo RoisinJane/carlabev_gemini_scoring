@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="250" viewBox="0 0 1040 250" role="img" aria-labelledby="title description">
+  <title id="title">CARLA BEV to Gemini scoring pipeline</title>
+  <desc id="description">CARLA video or ordered BEV images are uploaded with an evaluation rubric to Gemini, which returns JSON that is parsed and saved.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/>
+    </marker>
+    <style>
+      .box { fill: #f8fafc; stroke: #94a3b8; stroke-width: 2; rx: 12; }
+      .title { fill: #0f172a; font: 600 18px sans-serif; text-anchor: middle; }
+      .label { fill: #475569; font: 14px sans-serif; text-anchor: middle; }
+      .arrow { stroke: #64748b; stroke-width: 2.5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect class="box" x="20" y="58" width="205" height="134"/>
+  <text class="title" x="122" y="105">CARLA BEV input</text>
+  <text class="label" x="122" y="135">Video or ordered frames</text>
+  <text class="label" x="122" y="157">Sampling / frame selection</text>
+  <line class="arrow" x1="235" y1="125" x2="285" y2="125"/>
+  <rect class="box" x="295" y="58" width="205" height="134"/>
+  <text class="title" x="397" y="105">Gemini Files API</text>
+  <text class="label" x="397" y="135">Upload media</text>
+  <text class="label" x="397" y="157">Video metadata if applicable</text>
+  <line class="arrow" x1="510" y1="125" x2="560" y2="125"/>
+  <rect class="box" x="570" y="58" width="205" height="134"/>
+  <text class="title" x="672" y="105">Multimodal prompt</text>
+  <text class="label" x="672" y="135">Gemini 2.5 Pro</text>
+  <text class="label" x="672" y="157">Rubric + visual input</text>
+  <line class="arrow" x1="785" y1="125" x2="835" y2="125"/>
+  <rect class="box" x="845" y="58" width="175" height="134"/>
+  <text class="title" x="932" y="105">JSON result</text>
+  <text class="label" x="932" y="135">Parse and normalize</text>
+  <text class="label" x="932" y="157">Save to disk</text>
+</svg>
